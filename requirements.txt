@@ -1,0 +1,5 @@
+streamlit>=1.40
+requests
+gTTS            # optional: spoken replies
+faster-whisper  # optional: voice input (ASR)
+anthropic       # optional: LLM answer wording (set ANTHROPIC_API_KEY)
